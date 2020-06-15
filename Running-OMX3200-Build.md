@@ -13,9 +13,10 @@
             ```
 1. Set up the Vivado Project:
     1. Copy the Project to your:
-    ```
-    cp -r /home/petya/FPGA_Designs_proj/omx3200/omx3200_13p_proj /home/<YOUR_USER_NAME>/FPGA_Designs_proj/omx3200
-    ```
+        ```
+        cp -r /home/petya/FPGA_Designs_proj/omx3200/omx3200_13p_proj \
+             /home/<USER>/FPGA_Designs_proj/omx3200
+        ```
     1. Verify it's all there:
         ```
         ls /home/aaleyan/FPGA_Designs_proj/omx3200/omx3200_13p_proj
