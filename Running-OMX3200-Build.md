@@ -1,5 +1,5 @@
 1. Open ComponentSoftware Document Explorer
-    1. Update (they should get downloaded to c:\FPGA_Designs; this directory is mounted on the Linux servers as well)
+    1. Update (they should get downloaded to ```c:\FPGA_Designs```; this directory is mounted on the **Linux build servers** as well)
         1. ```Omx3200```
         1. ```NQ_modules```
         1. ```dp800_common_src```
