@@ -31,9 +31,9 @@
 1. Launch Vivado and open the project: 
     1. Launch vivado: ```vivado.sh```
     1. Open the project: **File->Open Project**
-    1. Set the ports to 1 to reduce the build time:
-        1. Open the top file and confirm that the C_NUM_DATAPATHS generic is there
-        1. Go to Flow Navigator->Project Manager->Settings->General->Language Options->Generic/Parameters
+    1. Modify the number of ports from 8 to 1 to reduce the build time:
+        1. Open the **top** file and confirm that the **C_NUM_DATAPATHS** generic is there
+        1. Go to **Flow Navigator->Project Manager->Settings->General->Language Options->Generic/Parameters**
             1. Hit **+**
                 1. **Name: C_NUM_DATAPATH**
                 1. **Value: 1**
