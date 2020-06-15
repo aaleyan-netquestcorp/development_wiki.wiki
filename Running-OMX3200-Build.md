@@ -27,7 +27,7 @@
         drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.sim/
         ```
     1. Remove temp files: ```rm -r $(ls | egrep '[[:alnum:]]{16}')```
-    1. fix the path: ```sed -i 's/petya/<YOUR_USER_NAME/g' omx3200_13p_proj.xpr```
+    1. fix the path: ```sed -i 's/petya/<YOUR_USER_NAME>/g' omx3200_13p_proj.xpr```
 1. Launch Vivado and open the project: 
     1. Launch vivado: ```vivado.sh```
     1. Open the project: **File->Open Project**
