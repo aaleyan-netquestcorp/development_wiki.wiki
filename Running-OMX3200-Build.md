@@ -11,12 +11,17 @@
             drwxr-xr-x 2 root root 0 Jun 12 08:33 NQ_modules/
             drwxr-xr-x 2 root root 0 Jun 12 08:48 omx3200/
             ```
-1. Copy the Project to your ```/home/aaleyan/FPGA_Designs_proj/omx3200```:
+1. Set up the Vivado Project:
+    1. Copy the Project to your:
     ```
-    ls /home/aaleyan/FPGA_Designs_proj/omx3200
-    drwxr-xr-x 7 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 15 09:11 omx3200_13p_proj/
-    drwxr-xr-x 4 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.cache/
-    drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.hw/
-    drwxr-xr-x 5 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.runs/
-    drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.sim/
+    cp -r /home/petya/FPGA_Designs_proj/omx3200/omx3200_13p_proj /home/<YOUR_USER_NAME>/FPGA_Designs_proj/omx3200
     ```
+    1. Verify it's all there:
+        ```
+        ls /home/aaleyan/FPGA_Designs_proj/omx3200/omx3200_13p_proj
+        drwxr-xr-x 7 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 15 09:11 omx3200_13p_proj/
+        drwxr-xr-x 4 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.cache/
+        drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.hw/
+        drwxr-xr-x 5 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.runs/
+        drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.sim/
+        ```
