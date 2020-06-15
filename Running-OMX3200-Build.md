@@ -14,8 +14,8 @@
 1. Set up the Vivado Project:
     1. Copy the Project to your:
         ```
-        cp -r /home/petya/FPGA_Designs_proj/omx3200/omx3200_13p_proj \
-             /home/<USER>/FPGA_Designs_proj/omx3200
+        cp -rv /home/petya/FPGA_Designs_proj/omx3200/omx3200_13p_proj \
+               /home/<you>/FPGA_Designs_proj/omx3200
         ```
     1. Verify it's all there:
         ```
@@ -26,3 +26,5 @@
         drwxr-xr-x 5 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.runs/
         drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.sim/
         ```
+    1. Remove temp files: ```rm -r $(ls | egrep '[[:alnum:]]{16}')```
+    1. fix the path: ```sed -i 's/petya/aaleyan/g' omx3200_13p_proj.xpr```
