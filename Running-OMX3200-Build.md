@@ -28,3 +28,4 @@
         ```
     1. Remove temp files: ```rm -r $(ls | egrep '[[:alnum:]]{16}')```
     1. fix the path: ```sed -i 's/petya/aaleyan/g' omx3200_13p_proj.xpr```
+1. Launch Vivado: ```vivado.sh```
