@@ -7,16 +7,16 @@
         1. (for your own reccord) see the fstab entry: ```grep <YOUR_USERNAME> /etc/fstab```
         1. Run this command: ```ls -la ~/FPGA_Designs```
             ```
-            drwxr-xr-x  2 root    root       0 Jun 12 08:46 dp800_common_src/
-            drwxr-xr-x  2 root    root       0 Jun 12 08:33 NQ_modules/
-            drwxr-xr-x  2 root    root       0 Jun 12 08:48 omx3200/
+            drwxr-xr-x 2 root root 0 Jun 12 08:46 dp800_common_src/
+            drwxr-xr-x 2 root root 0 Jun 12 08:33 NQ_modules/
+            drwxr-xr-x 2 root root 0 Jun 12 08:48 omx3200/
             ```
 1. Copy the Project to your ```/home/aaleyan/FPGA_Designs_proj/omx3200```:
     ```
     ls /home/aaleyan/FPGA_Designs_proj/omx3200
-    drwxr-xr-x 7 aaleyan aaleyan 4096 Jun 15 09:11 omx3200_13p_proj/
-    drwxr-xr-x 4 aaleyan aaleyan 4096 Jun 12 08:58 omx3200_13p_proj.cache/
-    drwxr-xr-x 2 aaleyan aaleyan 4096 Jun 12 08:58 omx3200_13p_proj.hw/
-    drwxr-xr-x 5 aaleyan aaleyan 4096 Jun 12 08:58 omx3200_13p_proj.runs/
-    drwxr-xr-x 2 aaleyan aaleyan 4096 Jun 12 08:58 omx3200_13p_proj.sim/
+    drwxr-xr-x 7 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 15 09:11 omx3200_13p_proj/
+    drwxr-xr-x 4 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.cache/
+    drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.hw/
+    drwxr-xr-x 5 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.runs/
+    drwxr-xr-x 2 <YOU_USER_NAME> <YOU_USER_NAME> 4096 Jun 12 08:58 omx3200_13p_proj.sim/
     ```
