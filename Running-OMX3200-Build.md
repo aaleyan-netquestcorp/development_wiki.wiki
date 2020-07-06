@@ -1,6 +1,6 @@
 1. Open ComponentSoftware Document Explorer
     1. Update these repos (they should get downloaded to ```c:\FPGA_Designs```; this directory is mounted on the **Linux build servers** as well)
-        1. ```Omx3200```
+        1. ```omx3200```
         1. ```NQ_modules```
         1. ```dp800_common_src```
     1. Open the Linux Server and make sure you can see the 3 directories above mounted as per fstab file: 
