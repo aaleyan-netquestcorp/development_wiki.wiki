@@ -35,7 +35,7 @@
         1. Open the **top** file and confirm that the **C_NUM_DATAPATHS** generic is there
         1. Go to **Flow Navigator->Project Manager->Settings->General->Language Options->Generic/Parameters**
             1. Hit **+**
-                1. **Name: C_NUM_DATAPATH**
+                1. **Name: C_NUM_DATAPATHS**
                 1. **Value: 1**
     1. Make sure the **new_constraints.xdc** is removed under **Project Manager->Constraints->constrs_multiboot** (if not , Vivado will let you know by throwing an error during the build.
     1. Launch the build.
